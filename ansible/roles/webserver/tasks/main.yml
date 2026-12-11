@@ -1,0 +1,20 @@
+---
+- name: Install nginx
+  ansible.builtin.apt:
+    name: "{{ webserver_package }}"
+    state: present
+
+- name: Deploy demo index page
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: /var/www/html/index.html
+    owner: www-data
+    group: www-data
+    mode: "0644"
+  notify: reload nginx
+
+- name: Ensure nginx is enabled and running
+  ansible.builtin.systemd:
+    name: nginx
+    enabled: true
+    state: started

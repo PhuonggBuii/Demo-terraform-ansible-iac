@@ -1,0 +1,11 @@
+# Copy this file to terraform.tfvars and fill in real values.
+# terraform.tfvars is git-ignored on purpose (it may contain lab-specific IPs).
+
+control_node_ip   = "192.168.56.10"
+control_node_user = "ubuntu"
+
+managed_node_ip   = "192.168.56.11"
+managed_node_user = "ubuntu"
+
+ssh_port             = 22
+run_ansible_on_apply = false

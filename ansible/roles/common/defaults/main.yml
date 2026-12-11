@@ -1,0 +1,10 @@
+---
+admin_packages:
+  - curl
+  - vim
+  - htop
+  - net-tools
+  - unattended-upgrades
+  - ca-certificates
+  - chrony
+timezone: Asia/Ho_Chi_Minh

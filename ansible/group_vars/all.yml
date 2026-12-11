@@ -1,0 +1,7 @@
+---
+ansible_python_interpreter: /usr/bin/python3
+timezone: Asia/Ho_Chi_Minh
+
+# Only flip to true AFTER confirming key-based SSH login works end to end.
+# Setting this true disables SSH password auth on the managed node.
+harden_ssh: false

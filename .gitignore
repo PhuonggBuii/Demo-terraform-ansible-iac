@@ -1,0 +1,20 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/*.tfvars
+!terraform/terraform.tfvars.example
+terraform/*.tfplan
+terraform/generated/
+terraform/crash.log
+
+# Ansible
+ansible/inventory/hosts.ini
+*.retry
+
+# OS / editor
+.DS_Store
+*.swp
+*.log
+.vscode/

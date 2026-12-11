@@ -1,0 +1,7 @@
+---
+- name: Connectivity smoke test
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Ping host over SSH + Python
+      ansible.builtin.ping:

@@ -1,0 +1,8 @@
+---
+- name: Configure the Managed Node (base hardening + demo web service)
+  hosts: managed
+  become: true
+  roles:
+    - common
+    - security
+    - webserver

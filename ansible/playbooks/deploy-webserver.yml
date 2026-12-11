@@ -1,0 +1,6 @@
+---
+- name: Deploy/update only the demo web service
+  hosts: managed
+  become: true
+  roles:
+    - webserver

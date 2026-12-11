@@ -1,0 +1,8 @@
+---
+webserver_package: nginx
+webserver_port: 80
+demo_site_title: "Terraform + Ansible IaC Demo"
+
+ufw_allowed_ports:
+  - 22
+  - 80
